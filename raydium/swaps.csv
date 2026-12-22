@@ -1,0 +1,5 @@
+utc_day,pool,swap_usd
+2026-01-01,example-pool,12.50
+2026-01-01,example-pool,7.25
+2026-01-01,other-pool,100.00
+2026-01-02,example-pool,3.00
