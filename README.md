@@ -35,3 +35,13 @@ The fixtures illustrate the inputs each recipe needs. Check your export manifest
 | --- | --- | --- |
 | Calculate daily USD swap volume for one Raydium pool | [DuckDB recipe](raydium/) | [NoLimitNodes Trading Datasets](https://nolimitnodes.com/products/trading-datasets) |
 | Find a transaction in a directory of block JSON files | [Python recipe](raw-blocks/) | [NoLimitNodes Historical Blocks](https://nolimitnodes.com/products/historical-blocks) |
+
+## Related repositories
+
+More open-source tools from NoLimitNodes:
+
+- [pumpfun-historical-data](https://github.com/no-limit-nodes/pumpfun-historical-data): Pump.fun historical data sample with DuckDB backtesting recipes
+- [hyperliquid-historical-data](https://github.com/no-limit-nodes/hyperliquid-historical-data): Hyperliquid historical data sample with DuckDB backtesting recipes
+- [solana-block-archive-verifier](https://github.com/no-limit-nodes/solana-block-archive-verifier): Verify a Solana block archive against SHA-256 manifests
+
+See [all NoLimitNodes repositories](https://github.com/no-limit-nodes).
